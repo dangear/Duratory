@@ -1,0 +1,238 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool, specifically when used with LiteIDE
+*.out
+
+# Dependency directories (remove the comment below to include it)
+# vendor/
+
+# Go workspace file
+go.work
+
+# Go module files (если вы не хотите коммитить go.sum)
+# go.sum
+
+# Go vendor directory
+vendor/
+
+# IDE and editor files
+## VS Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.vscode/launch.json
+.vscode/tasks.json
+
+## IntelliJ
+.idea/
+*.iml
+*.iws
+
+## Vim
+*.swp
+*.swo
+*~
+
+## Sublime Text
+*.sublime-workspace
+*.sublime-project
+
+## Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+## macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Thumbnails
+._*
+
+# Files that might appear in the root of a volume
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Directories potentially created on remote AFP share
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Windows
+# Windows thumbnail cache files
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+
+# Dump file
+*.stackdump
+
+# Folder config file
+[Dd]esktop.ini
+
+# Recycle Bin used on file shares
+$RECYCLE.BIN/
+
+# Windows Installer files
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+
+# Windows shortcuts
+*.lnk
+
+# Linux
+*~
+
+# temporary files which can be created if a process still has a handle open of a deleted file
+.fuse_hidden*
+
+# KDE directory preferences
+.directory
+
+# Linux trash folder which might appear on any partition or disk
+.Trash-*
+
+# .nfs files are created when an open file is removed but is still being accessed
+.nfs*
+
+# Build and distribution directories
+/dist/
+/build/
+/out/
+/bin/
+/pkg/
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Coverage tools
+coverage.txt
+coverage.out
+*.cover
+*.coverprofile
+
+# Profiling data
+profile.out
+*.prof
+
+# Log files
+*.log
+logs/
+
+# Temp files
+tmp/
+temp/
+
+# Generated files
+.generated/
+
+# Secrets and sensitive data
+secrets.yaml
+*.pem
+*.key
+*.crt
+*.cert
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Backup files
+*.bak
+*.backup
+
+# Configuration overrides
+config.local.yaml
+config.dev.yaml
+config.prod.yaml
+
+# Documentation
+godoc/
+
+# Binaries installed via go install
+$(GOPATH)/bin/
+$(GOPATH)/pkg/
+
+# Go modules (можно игнорировать, если хотите коммитить зависимости)
+# go/pkg/mod/
+
+# Go test cache
+/.go-test-cache/
+
+# Go build cache
+/.go-build-cache/
+
+# Protocol buffer generated files
+*.pb.go
+
+# gRPC generated files
+*_grpc.pb.go
+
+# Mock files
+_mock.go
+
+# Swagger files
+/swagger/
+swagger.yaml
+swagger.json
+
+# Compressed files
+*.zip
+*.tar.gz
+*.tgz
+*.rar
+
+# Project-specific ignores
+# (добавьте здесь специфичные для вашего проекта файлы)
+
+# Пример для специфичных файлов вашего приложения
+# /configs/production.yaml
+# /configs/development.yaml
+
+# JetBrains IDE
+.idea/
+
+# Visual Studio Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# GoLand
+.idea/
+
+# Kubernetes files (если используете k8s)
+.kube/
